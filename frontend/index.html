@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LatencyLens - API Performance Tester</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+  <main class="container">
+    <section class="header">
+      <p class="subtitle">LatencyLens</p>
+      <h1>API Performance, Instantly Tested</h1>
+      <p class="description">Enter any REST endpoint, run a load test, and analyze latency, reliability, and stability.</p>
+    </section>
+
+    <section class="form-section">
+      <form id="testForm">
+        <div class="form-group">
+          <label for="endpoint">Endpoint URL</label>
+          <input
+            type="url"
+            id="endpoint"
+            name="endpoint"
+            placeholder="https://api.github.com/users/octocat"
+            required
+          />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="httpMethod">HTTP Method</label>
+            <select id="httpMethod" name="httpMethod">
+              <option value="GET">GET</option>
+              <option value="POST">POST</option>
+              <option value="PUT">PUT</option>
+              <option value="DELETE">DELETE</option>
+              <option value="PATCH">PATCH</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="requestCount">Request Count</label>
+            <input
+              type="number"
+              id="requestCount"
+              name="requestCount"
+              value="10"
+              min="1"
+              max="100"
+              required
+            />
+          </div>
+          <button type="submit" id="submitBtn" class="btn-primary">Run Test</button>
+        </div>
+
+        <div class="form-group" id="bodyGroup" style="display: none;">
+          <label for="requestBody">Request Body (JSON)</label>
+          <textarea
+            id="requestBody"
+            name="requestBody"
+            placeholder="{&quot;key&quot;: &quot;value&quot;}"
+            rows="4"
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="customHeaders">Custom Headers (JSON, optional)</label>
+          <textarea
+            id="customHeaders"
+            name="customHeaders"
+            placeholder="{&quot;Authorization&quot;: &quot;Bearer token&quot;, &quot;X-Custom-Header&quot;: &quot;value&quot;}"
+            rows="3"
+          ></textarea>
+        </div>
+
+        <p class="form-hint" id="loadHint">Current load profile: 10 requests</p>
+        <p id="errorMsg" class="error-msg"></p>
+      </form>
+    </section>
+
+    <section id="resultsSection" class="results-section" style="display: none;">
+      <div class="export-box">
+        <h2>Export Results</h2>
+        <div class="export-buttons">
+          <button id="exportJSON" class="btn-export">📥 Download JSON</button>
+          <button id="exportCSV" class="btn-export">📥 Download CSV</button>
+        </div>
+      </div>
+      <div class="metrics-grid" id="metricsGrid"></div>
+      <div class="insights-box">
+        <h2>Performance Insights</h2>
+        <ul id="insightsList"></ul>
+        <p id="stabilityText" class="stability-text"></p>
+      </div>
+      <div class="requests-table-box">
+        <h2>Request Details</h2>
+        <div class="requests-table-wrapper">
+          <table class="requests-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Status</th>
+                <th>Latency (ms)</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody id="requestsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p class="footer-credit">Created by <a href="https://www.linkedin.com/in/aman-kumar-show/" target="_blank" rel="noopener noreferrer">Aman Show</a></p>
+        <p class="footer-copyright">&copy; 2026 LatencyLens. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="/about" class="footer-link">Learn More</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Set light mode as default
+    document.documentElement.setAttribute('data-theme', 'light');
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

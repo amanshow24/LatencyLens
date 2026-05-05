@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About LatencyLens</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/mobile.css">
+</head>
+<body>
+  <main class="container about-page">
+    <section class="about-hero">
+      <p class="subtitle">About LatencyLens</p>
+      <h1>Everything About This API Performance Tool</h1>
+      <p class="description">
+        LatencyLens is a lightweight web tool to test REST API performance by sending repeated requests and analyzing
+        speed, reliability, and stability under load.
+      </p>
+      <a href="/" class="about-back-btn">Back to Home</a>
+    </section>
+
+    <section class="about-section">
+      <h2>What LatencyLens Does</h2>
+      <ul>
+        <li>Runs repeated API requests (1 to 100) against a target endpoint.</li>
+        <li>Measures latency for every request in milliseconds.</li>
+        <li>Calculates percentile and spread metrics for deeper performance visibility.</li>
+        <li>Shows success rate, request-level status, and performance insights.</li>
+        <li>Supports GET, POST, PUT, DELETE, and PATCH methods.</li>
+        <li>Exports test reports in JSON and CSV formats for sharing and archives.</li>
+      </ul>
+    </section>
+
+    <section class="about-section">
+      <h2>How Testing Works</h2>
+      <ol>
+        <li>Enter an endpoint URL.</li>
+        <li>Select HTTP method.</li>
+        <li>Set request count.</li>
+        <li>Optionally add JSON request body and custom headers.</li>
+        <li>Run the test and review metrics, insights, and request details.</li>
+      </ol>
+      <p class="about-note">Tip: For method-specific testing examples, use endpoints from httpbin.org.</p>
+    </section>
+
+    <section class="about-section">
+      <h2>Metrics Explained</h2>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>Average Latency</h3>
+          <p>Mean response time across all requests.</p>
+        </article>
+        <article class="about-card">
+          <h3>P50 Latency</h3>
+          <p>Median response time. Half of requests are faster than this value.</p>
+        </article>
+        <article class="about-card">
+          <h3>P95 Latency</h3>
+          <p>95th percentile latency, helpful for understanding near-worst normal behavior.</p>
+        </article>
+        <article class="about-card">
+          <h3>P99 Latency</h3>
+          <p>99th percentile latency, useful for identifying tail-latency spikes.</p>
+        </article>
+        <article class="about-card">
+          <h3>Fastest / Slowest</h3>
+          <p>Best and worst observed response times in the current test run.</p>
+        </article>
+        <article class="about-card">
+          <h3>Response Time Range</h3>
+          <p>Difference between slowest and fastest latency values.</p>
+        </article>
+        <article class="about-card">
+          <h3>Success Rate</h3>
+          <p>Percentage of successful responses (HTTP 2xx and 3xx).</p>
+        </article>
+        <article class="about-card">
+          <h3>Stability Score</h3>
+          <p>Standard deviation of latencies. Lower means more consistent response time.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2>Current Scope and Limits</h2>
+      <ul>
+        <li>Request count per test: 1 to 100</li>
+        <li>Default timeout: 10 seconds per request</li>
+        <li>Supported protocols: HTTP and HTTPS only</li>
+        <li>No database persistence in current version</li>
+      </ul>
+    </section>
+
+    <section class="about-section">
+      <h2>Why LatencyLens</h2>
+      <p>
+        LatencyLens focuses on practical API performance checks with minimal setup. It is ideal for developers and teams
+        who need fast, repeatable measurements for endpoint behavior without heavy tooling.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p class="footer-credit">Created by <a href="https://www.linkedin.com/in/aman-kumar-show/" target="_blank" rel="noopener noreferrer">Aman Show</a></p>
+        <p class="footer-copyright">&copy; 2026 LatencyLens. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="/" class="footer-link">Back to Home</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.documentElement.setAttribute('data-theme', 'light');
+  </script>
+</body>
+</html>

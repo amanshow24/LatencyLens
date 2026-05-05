@@ -1,0 +1,13 @@
+{
+  "name": "latencylens",
+  "version": "1.0.0",
+  "description": "REST API latency and reliability performance tester",
+  "scripts": {
+    "start": "npm start --prefix backend",
+    "dev": "npm run dev --prefix backend"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

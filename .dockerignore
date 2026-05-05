@@ -1,0 +1,8 @@
+node_modules
+backend/node_modules
+.git
+.gitignore
+README.md
+*.log
+*.md
+Dockerfile
